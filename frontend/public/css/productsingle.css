@@ -1,0 +1,94 @@
+
+.detail-layout {
+    display: flex;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.detail-image-wrap {
+    flex: 1;
+}
+
+.detail-image {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.detail-info {
+    flex: 1;
+}
+
+.detail-category-pill {
+    display: inline-block;
+    background: #f0f0f0;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.detail-price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #db1d1d;
+    margin: 15px 0;
+}
+
+.in-stock {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.out-of-stock {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.qty-control {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-left: 15px;
+}
+
+.qty-control button {
+    padding: 5px 15px;
+    background: #f8f9fa;
+    border: none;
+    cursor: pointer;
+}
+
+.qty-control span {
+    padding: 5px 15px;
+    min-width: 40px;
+    text-align: center;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+}
+
+.detail-add-btn {
+    margin: 20px 0;
+    padding: 12px 30px;
+    font-size: 18px;
+}
+
+.detail-total {
+    margin: 20px 0;
+    font-size: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.detail-total-value {
+    font-weight: bold;
+    color: #db1d1d;
+    margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+    .detail-layout {
+        flex-direction: column;
+    }
+}
